@@ -1,0 +1,31 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Dataset (too large for GitHub, download link is in the README)
+data/
+*.zip
+*.mp4
+sample_data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# hand_landmarker
+hand_landmarker.task
+# Local test results (hand landmarks of testers) and pip cache
+live_tests/
+.venv-pipcache/
+# the hand model the pipeline and the website need (overrides the rule above)
+!models/mediapipe/hand_landmarker.task
+!web/assets/models/hand_landmarker.task
+# local editor / preview settings
+.claude/
