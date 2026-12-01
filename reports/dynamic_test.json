@@ -1,0 +1,16 @@
+{
+ "model": "GRU (48)",
+ "test_accuracy": 0.9917,
+ "test_macro_f1": 0.972,
+ "test_real_videos": 61,
+ "test_real_videos_acc": 0.9508,
+ "test_real_videos_wrongly_none": 2,
+ "test_none_rejected": 1.0,
+ "per_letter_recall": {
+  "Alifmad": 0.9444,
+  "Jeem": 0.9333,
+  "Aray": 0.9412,
+  "2-Hay": 1.0,
+  "none": 1.0
+ }
+}

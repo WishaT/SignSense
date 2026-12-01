@@ -1,0 +1,52 @@
+{
+ "threshold": 0.8,
+ "separation": {
+  "space": {
+   "median_distance_to_nearest_letter": 6.33,
+   "closest_letters": {
+    "Fay": 441,
+    "Say": 420,
+    "Sheen": 1
+   }
+  },
+  "delete": {
+   "median_distance_to_nearest_letter": 9.15,
+   "closest_letters": {
+    "Zaal": 401,
+    "Suad": 341,
+    "Alif": 9
+   }
+  },
+  "typical_letter_to_letter_nearest_distance": 0.37
+ },
+ "leave_one_recorder_out": [
+  {
+   "held_out_recorder": "aamina",
+   "space_recall": 1.0,
+   "delete_recall": 0.9817,
+   "false_alarms_on_test_letters": "0/454",
+   "letters_taken_for_control": {},
+   "letter_accuracy": 0.9559,
+   "false_alarms_on_live_webcam_letters": "0/480"
+  },
+  {
+   "held_out_recorder": "fahad",
+   "space_recall": 0.9963,
+   "delete_recall": 0.9606,
+   "false_alarms_on_test_letters": "0/454",
+   "letters_taken_for_control": {},
+   "letter_accuracy": 0.9626,
+   "false_alarms_on_live_webcam_letters": "0/480"
+  },
+  {
+   "held_out_recorder": "wisha",
+   "space_recall": 0.9967,
+   "delete_recall": 1.0,
+   "false_alarms_on_test_letters": "0/454",
+   "letters_taken_for_control": {},
+   "letter_accuracy": 0.9405,
+   "false_alarms_on_live_webcam_letters": "0/480"
+  }
+ ],
+ "letter_accuracy_without_controls": 0.9537
+}

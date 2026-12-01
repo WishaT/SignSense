@@ -1,0 +1,5 @@
+model,val_accuracy,val_macro_f1,val_real_videos_acc,val_none_rejected
+LogisticRegression,0.994413407821229,0.9773815070121227,0.9655172413793104,1.0
+RandomForest,0.9972067039106145,0.9932144972804136,1.0,0.9966666666666667
+HistGradientBoosting,1.0,1.0,1.0,1.0
+GRU (48),1.0,1.0,1.0,1.0

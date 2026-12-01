@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignSense · Urdu fingerspelling to text</title>
+  <meta name="description" content="SignSense turns Pakistan Sign Language fingerspelling of the 40 Urdu letters into written Urdu, live in the browser. A data science project at FAST-NUCES.">
+  <meta property="og:title" content="SignSense · Urdu fingerspelling to text">
+  <meta property="og:description" content="Spell names in Pakistan Sign Language in front of a webcam and read them as Urdu text. Runs in your browser; no video leaves your device.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SignSense","applicationCategory":"AccessibilityApplication","operatingSystem":"Web browser","description":"Pakistan Sign Language fingerspelling (40 Urdu letters) to Urdu text, running in the browser.","offers":{"@type":"Offer","price":"0"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0e5e6f"/><path d="M11 24V11.5a1.6 1.6 0 0 1 3.2 0V17m0-7.5a1.6 1.6 0 0 1 3.2 0V17m0-6.5a1.6 1.6 0 0 1 3.2 0V18c0 4-2.5 6-5.5 6H14c-1.5 0-2.4-.6-3-1.6L8 17.6a1.5 1.5 0 0 1 2.4-1.8L11 17" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>SignSense</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html" aria-current="page">Project</a>
+      <a href="app.html">Live typing</a>
+      <a href="letters.html">Letter guide</a>
+      <a class="hide-sm" href="#results">Results</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Pakistan Sign Language · Urdu alphabet</p>
+        <h1>Fingerspell in sign language. Read it as Urdu.</h1>
+        <p class="lead">Names and new words have no sign of their own, so they are spelled letter by letter. SignSense watches your hand through the camera and types each of the 40 Urdu letters as you sign it.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="app.html">Try it live</a>
+          <a class="btn btn--ghost" href="letters.html">Learn the letters</a>
+        </div>
+        <ul class="proof" id="proof">
+          <li><strong>40</strong>letters, 36 still and 4 moving</li>
+          <li><strong data-r="test_letter">–</strong>letters right for new signers</li>
+          <li><strong>0</strong>video uploaded: it runs in your browser</li>
+        </ul>
+      </div>
+      <figure class="stage" id="stage" aria-label="Animated hand drawn from the dataset's average landmarks for each letter">
+        <svg id="stagehand" viewBox="0 0 400 400" role="img" aria-label="Hand shape"></svg>
+        <div class="stage__letter" id="stagech" aria-hidden="true">ا</div>
+        <figcaption class="stage__name" id="stagename">Alif</figcaption>
+        <span class="stage__note">Average hand shape of 84 signers</span>
+      </figure>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>From a hand to a word in four steps</h2>
+      <div class="grid-4">
+        <div class="card reveal"><p class="num">01</p><h3>Find the hand</h3><p>Google's MediaPipe finds 21 points on your hand in every camera frame, inside your browser.</p></div>
+        <div class="card reveal"><p class="num">02</p><h3>Read its shape</h3><p>98 measurements (finger positions, bends, distances, palm direction) go to a small neural network trained on 84 signers.</p></div>
+        <div class="card reveal"><p class="num">03</p><h3>Notice movement</h3><p>آ ج ڑ ہ are made with a motion. When your hand moves and settles, a second model decides if that was one of them.</p></div>
+        <div class="card reveal"><p class="num">04</p><h3>Type with care</h3><p>A letter is typed once it is held steadily. Open palm adds a space, thumbs down deletes, and known words are spell-checked.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="results">
+    <div class="wrap">
+      <p class="eyebrow">Results</p>
+      <h2>Measured on people the models never saw</h2>
+      <p class="lead">The dataset was split by person, so every number below comes from signers who were not used for training or for choosing models.</p>
+      <div class="grid-3" id="resultcards"></div>
+      <p class="small" id="resultnote"></p>
+      <p class="small">The full report with methods, results and limits is <code>reports/REVIEW.md</code> in the project folder.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="eyebrow">About the project</p>
+      <h2>Built for the people who spell their names in sign</h2>
+      <p class="lead">Data Science course project at FAST-NUCES, supervised by Ms. Sobia Tariq. Group: Aamina Iftikhar, Wisha Tahir and Muhammad Fahad Idrees.</p>
+      <div class="grid-3">
+        <div class="card"><h3>Data</h3><p>UAlpha40 by Bahria University (CC BY 4.0): 22,280 photos of 36 static letters from 84 people and 393 videos of the 4 moving letters. Space and delete gestures were recorded by the team.</p></div>
+        <div class="card"><h3>Privacy</h3><p>The camera picture is processed on your device and never uploaded. The site loads no trackers and no outside fonts or scripts.</p></div>
+        <div class="card"><h3>Limits</h3><p>Accuracy was measured on dataset photos and recorded videos of new people, plus one live webcam session. Results for fluent Deaf signers in everyday conditions still need testing.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">SignSense · FAST-NUCES · Dataset: UAlpha40, Sajid, Javaid &amp; Baloch, Bahria University (CC BY 4.0) · Hand tracking: Google MediaPipe (Apache 2.0) · Fonts: Noto Nastaliq Urdu, Plus Jakarta Sans (OFL)</div></footer>
+<script type="module" src="assets/js/home.js"></script>
+</body>
+</html>

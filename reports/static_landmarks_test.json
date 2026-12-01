@@ -1,0 +1,70 @@
+{
+ "model": "MLP (256-128)",
+ "train_photos": "all",
+ "augmented": true,
+ "scored_on": "original photos of test people",
+ "test_photos": 454,
+ "test_people": 13,
+ "test_accuracy": 0.9581,
+ "test_macro_f1": 0.9578,
+ "test_top3": 0.9956,
+ "test_acc_95ci_people_bootstrap": [
+  0.938,
+  0.9744
+ ],
+ "test_acc_all_photos_incl_augmented": 0.9518,
+ "test_per_person_min": 0.8889,
+ "test_per_person_median": 0.9722,
+ "test_acc_counting_no_hand_as_wrong": 0.9498,
+ "coverage_table": [
+  {
+   "threshold": 0.5,
+   "kept": 1.0,
+   "acc_kept": 0.9581
+  },
+  {
+   "threshold": 0.7,
+   "kept": 0.991,
+   "acc_kept": 0.9622
+  },
+  {
+   "threshold": 0.8,
+   "kept": 0.982,
+   "acc_kept": 0.9686
+  },
+  {
+   "threshold": 0.9,
+   "kept": 0.969,
+   "acc_kept": 0.975
+  },
+  {
+   "threshold": 0.95,
+   "kept": 0.958,
+   "acc_kept": 0.9793
+  }
+ ],
+ "live_frame_acc": 0.8729,
+ "live_recordings_majority_correct": "35/40",
+ "live_coverage_table": [
+  {
+   "threshold": 0.5,
+   "kept": 1.0,
+   "acc_kept": 0.8729
+  },
+  {
+   "threshold": 0.7,
+   "kept": 0.998,
+   "acc_kept": 0.8747
+  },
+  {
+   "threshold": 0.8,
+   "kept": 0.992,
+   "acc_kept": 0.8782
+  },
+  {
+   "threshold": 0.9,
+   "kept": 0.977,
+   "acc_kept": 0.887
+  }
+ ]
+}

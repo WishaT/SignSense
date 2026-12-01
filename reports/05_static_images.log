@@ -1,0 +1,147 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796067233.216171   16348 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796067237.612084   16348 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5
+
+[1m      0/9406464[0m [37m====================[0m [1m0s[0m 0s/step
+[1m  24576/9406464[0m [37m====================[0m [1m20s[0m 2us/step
+[1m  57344/9406464[0m [37m====================[0m [1m17s[0m 2us/step
+[1m 106496/9406464[0m [37m====================[0m [1m13s[0m 1us/step
+[1m 188416/9406464[0m [37m====================[0m [1m10s[0m 1us/step
+[1m 327680/9406464[0m [37m====================[0m [1m7s[0m 1us/step 
+[1m 589824/9406464[0m [32m=[0m[37m===================[0m [1m4s[0m 1us/step
+[1m1015808/9406464[0m [32m==[0m[37m==================[0m [1m3s[0m 0us/step
+[1m1204224/9406464[0m [32m==[0m[37m==================[0m [1m2s[0m 0us/step
+[1m1695744/9406464[0m [32m===[0m[37m=================[0m [1m2s[0m 0us/step
+[1m2220032/9406464[0m [32m====[0m[37m================[0m [1m1s[0m 0us/step
+[1m2744320/9406464[0m [32m=====[0m[37m===============[0m [1m1s[0m 0us/step
+[1m3383296/9406464[0m [32m=======[0m[37m=============[0m [1m1s[0m 0us/step
+[1m3907584/9406464[0m [32m========[0m[37m============[0m [1m0s[0m 0us/step
+[1m4382720/9406464[0m [32m=========[0m[37m===========[0m [1m0s[0m 0us/step
+[1m4923392/9406464[0m [32m==========[0m[37m==========[0m [1m0s[0m 0us/step
+[1m5513216/9406464[0m [32m===========[0m[37m=========[0m [1m0s[0m 0us/step
+[1m6070272/9406464[0m [32m============[0m[37m========[0m [1m0s[0m 0us/step
+[1m6643712/9406464[0m [32m==============[0m[37m======[0m [1m0s[0m 0us/step
+[1m7135232/9406464[0m [32m===============[0m[37m=====[0m [1m0s[0m 0us/step
+[1m7790592/9406464[0m [32m================[0m[37m====[0m [1m0s[0m 0us/step
+[1m8347648/9406464[0m [32m=================[0m[37m===[0m [1m0s[0m 0us/step
+[1m8871936/9406464[0m [32m==================[0m[37m==[0m [1m0s[0m 0us/step
+[1m9406464/9406464[0m [32m====================[0m[37m[0m [1m1s[0m 0us/step
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+  mobilenetv2 plain 0/2856 3s
+  mobilenetv2 plain 2560/2856 73s
+  mobilenetv2 color 0/2001 5s
+D:\Projects\DS\SignSense\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+{'backbone': 'mobilenetv2', 'C': 0.1, 'val_accuracy': 0.803, 'val_macro_f1': 0.8032}
+D:\Projects\DS\SignSense\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+{'backbone': 'mobilenetv2', 'C': 0.5, 'val_accuracy': 0.7955, 'val_macro_f1': 0.7947}
+Downloading data from https://storage.googleapis.com/keras-applications/efficientnetb0_notop.h5
+
+[1m       0/16705208[0m [37m====================[0m [1m0s[0m 0s/step
+[1m   16384/16705208[0m [37m====================[0m [1m2:29[0m 9us/step
+[1m   32768/16705208[0m [37m====================[0m [1m1:47[0m 6us/step
+[1m   49152/16705208[0m [37m====================[0m [1m1:59[0m 7us/step
+[1m   81920/16705208[0m [37m====================[0m [1m1:52[0m 7us/step
+[1m  114688/16705208[0m [37m====================[0m [1m1:29[0m 5us/step
+[1m  131072/16705208[0m [37m====================[0m [1m1:29[0m 5us/step
+[1m  180224/16705208[0m [37m====================[0m [1m1:12[0m 4us/step
+[1m  229376/16705208[0m [37m====================[0m [1m1:00[0m 4us/step
+[1m  278528/16705208[0m [37m====================[0m [1m53s[0m 3us/step 
+[1m  344064/16705208[0m [37m====================[0m [1m45s[0m 3us/step
+[1m  409600/16705208[0m [37m====================[0m [1m40s[0m 2us/step
+[1m  483328/16705208[0m [37m====================[0m [1m35s[0m 2us/step
+[1m  540672/16705208[0m [37m====================[0m [1m33s[0m 2us/step
+[1m  720896/16705208[0m [37m====================[0m [1m26s[0m 2us/step
+[1m  901120/16705208[0m [32m=[0m[37m===================[0m [1m21s[0m 1us/step
+[1m 1097728/16705208[0m [32m=[0m[37m===================[0m [1m18s[0m 1us/step
+[1m 1343488/16705208[0m [32m=[0m[37m===================[0m [1m15s[0m 1us/step
+[1m 1851392/16705208[0m [32m==[0m[37m==================[0m [1m12s[0m 1us/step
+[1m 2285568/16705208[0m [32m==[0m[37m==================[0m [1m9s[0m 1us/step 
+[1m 2695168/16705208[0m [32m===[0m[37m=================[0m [1m8s[0m 1us/step
+[1m 3350528/16705208[0m [32m====[0m[37m================[0m [1m6s[0m 0us/step
+[1m 3874816/16705208[0m [32m====[0m[37m================[0m [1m5s[0m 0us/step
+[1m 4186112/16705208[0m [32m=====[0m[37m===============[0m [1m5s[0m 0us/step
+[1m 5668864/16705208[0m [32m======[0m[37m==============[0m [1m3s[0m 0us/step
+[1m 6635520/16705208[0m [32m=======[0m[37m=============[0m [1m3s[0m 0us/step
+[1m 7323648/16705208[0m [32m========[0m[37m============[0m [1m2s[0m 0us/step
+[1m 7864320/16705208[0m [32m=========[0m[37m===========[0m [1m2s[0m 0us/step
+[1m 8486912/16705208[0m [32m==========[0m[37m==========[0m [1m2s[0m 0us/step
+[1m 8978432/16705208[0m [32m==========[0m[37m==========[0m [1m1s[0m 0us/step
+[1m 9502720/16705208[0m [32m===========[0m[37m=========[0m [1m1s[0m 0us/step
+[1m10027008/16705208[0m [32m============[0m[37m========[0m [1m1s[0m 0us/step
+[1m10534912/16705208[0m [32m============[0m[37m========[0m [1m1s[0m 0us/step
+[1m11091968/16705208[0m [32m=============[0m[37m=======[0m [1m1s[0m 0us/step
+[1m11599872/16705208[0m [32m=============[0m[37m=======[0m [1m1s[0m 0us/step
+[1m11763712/16705208[0m [32m==============[0m[37m======[0m [1m1s[0m 0us/step
+[1m11780096/16705208[0m [32m==============[0m[37m======[0m [1m1s[0m 0us/step
+[1m11829248/16705208[0m [32m==============[0m[37m======[0m [1m1s[0m 0us/step
+[1m11976704/16705208[0m [32m==============[0m[37m======[0m [1m1s[0m 0us/step
+[1m12746752/16705208[0m [32m===============[0m[37m=====[0m [1m0s[0m 0us/step
+[1m12959744/16705208[0m [32m===============[0m[37m=====[0m [1m0s[0m 0us/step
+[1m13139968/16705208[0m [32m===============[0m[37m=====[0m [1m0s[0m 0us/step
+[1m13336576/16705208[0m [32m===============[0m[37m=====[0m [1m0s[0m 0us/step
+[1m13500416/16705208[0m [32m================[0m[37m====[0m [1m0s[0m 0us/step
+[1m13697024/16705208[0m [32m================[0m[37m====[0m [1m0s[0m 0us/step
+[1m13877248/16705208[0m [32m================[0m[37m====[0m [1m0s[0m 0us/step
+[1m14073856/16705208[0m [32m================[0m[37m====[0m [1m0s[0m 0us/step
+[1m14270464/16705208[0m [32m=================[0m[37m===[0m [1m0s[0m 0us/step
+[1m14450688/16705208[0m [32m=================[0m[37m===[0m [1m0s[0m 0us/step
+[1m14647296/16705208[0m [32m=================[0m[37m===[0m [1m0s[0m 0us/step
+[1m14827520/16705208[0m [32m=================[0m[37m===[0m [1m0s[0m 0us/step
+[1m15024128/16705208[0m [32m=================[0m[37m===[0m [1m0s[0m 0us/step
+[1m15220736/16705208[0m [32m==================[0m[37m==[0m [1m0s[0m 0us/step
+[1m15400960/16705208[0m [32m==================[0m[37m==[0m [1m0s[0m 0us/step
+[1m15417344/16705208[0m [32m==================[0m[37m==[0m [1m0s[0m 0us/step
+[1m15499264/16705208[0m [32m==================[0m[37m==[0m [1m0s[0m 0us/step
+[1m15974400/16705208[0m [32m===================[0m[37m=[0m [1m0s[0m 0us/step
+[1m16072704/16705208[0m [32m===================[0m[37m=[0m [1m0s[0m 0us/step
+[1m16121856/16705208[0m [32m===================[0m[37m=[0m [1m0s[0m 0us/step
+[1m16269312/16705208[0m [32m===================[0m[37m=[0m [1m0s[0m 0us/step
+[1m16285696/16705208[0m [32m===================[0m[37m=[0m [1m0s[0m 0us/step
+[1m16498688/16705208[0m [32m===================[0m[37m=[0m [1m0s[0m 0us/step
+[1m16705208/16705208[0m [32m====================[0m[37m[0m [1m4s[0m 0us/step
+  efficientnetb0 plain 0/2856 5s
+  efficientnetb0 plain 2560/2856 65s
+  efficientnetb0 color 0/2001 5s
+D:\Projects\DS\SignSense\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+{'backbone': 'efficientnetb0', 'C': 0.1, 'val_accuracy': 0.783, 'val_macro_f1': 0.7752}
+D:\Projects\DS\SignSense\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+{'backbone': 'efficientnetb0', 'C': 0.5, 'val_accuracy': 0.7681, 'val_macro_f1': 0.7626}
+D:\Projects\DS\SignSense\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+chosen image model: mobilenetv2 0.1
+validation accuracy by landmark weight: {np.float64(0.0): 0.803, np.float64(0.1): 0.8329, np.float64(0.2): 0.8554, np.float64(0.3): 0.8753, np.float64(0.4): 0.9252, np.float64(0.5): 0.9626, np.float64(0.6): 0.9601, np.float64(0.7): 0.9601, np.float64(0.8): 0.9601, np.float64(0.9): 0.9601, np.float64(1.0): 0.9576} -> chosen 0.5
+{
+ "image_model": "mobilenetv2 frozen + logistic regression (C=0.1)",
+ "test_accuracy": 0.8546,
+ "test_macro_f1": 0.8514,
+ "test_top3": 0.9846,
+ "test_acc_95ci": [
+  0.8198,
+  0.8863
+ ],
+ "scored_on": "original photos of test people",
+ "fusion_weight_landmarks_chosen_on_val": 0.5,
+ "val_acc_by_weight": {
+  "0.0": 0.803,
+  "0.1": 0.8329,
+  "0.2": 0.8554,
+  "0.3": 0.8753,
+  "0.4": 0.9252,
+  "0.5": 0.9626,
+  "0.6": 0.9601,
+  "0.7": 0.9601,
+  "0.8": 0.9601,
+  "0.9": 0.9601,
+  "1.0": 0.9576
+ },
+ "test_acc_landmarks_only_same_images": 0.9581,
+ "test_acc_images_only_same_images": 0.8546,
+ "test_acc_fusion_chosen_same_images": 0.9692
+}
+05 exit 0

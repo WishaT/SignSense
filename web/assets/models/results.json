@@ -1,0 +1,23 @@
+{
+ "headline": {
+  "static_letter": "95.8%"
+ },
+ "cards": [
+  {
+   "value": "95.8%",
+   "title": "Still letters (36)",
+   "detail": "454 original photos of 13 new signers; 98.2% if the look-alike pair ط/ڈ counts as one sign."
+  },
+  {
+   "value": "95.1%",
+   "title": "Moving letters (آ ج ڑ ہ)",
+   "detail": "61 videos of new signers; every non-letter test movement was rejected."
+  },
+  {
+   "value": "98.2%",
+   "title": "Whole words typed right",
+   "detail": "170 dictionary words spelled with new signers' hands in a simulated camera stream; names: 92.9%."
+  }
+ ],
+ "note": "Space (open palm) and delete (thumbs down) were never triggered by a letter in testing. The live webcam check so far is one team member, not a fluent signer: 87.3% of frames correct."
+}

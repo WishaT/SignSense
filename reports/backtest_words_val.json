@@ -1,0 +1,37 @@
+{
+ "test_people_with_all_letters": 8,
+ "lexicon_words_correction_on": {
+  "set": "lexicon, correction on",
+  "words": 170,
+  "word_accuracy": 0.9824,
+  "mean_cer": 0.0051,
+  "words_with_moving_letters": 44,
+  "word_accuracy_with_moving_letters": 0.9545
+ },
+ "lexicon_words_correction_off": {
+  "set": "lexicon, correction off",
+  "words": 170,
+  "word_accuracy": 0.9588,
+  "mean_cer": 0.0097,
+  "words_with_moving_letters": 44,
+  "word_accuracy_with_moving_letters": 0.8409
+ },
+ "names_correction_on": {
+  "set": "names (not in dictionary)",
+  "words": 28,
+  "word_accuracy": 1,
+  "mean_cer": 0,
+  "words_with_moving_letters": 10,
+  "word_accuracy_with_moving_letters": 1
+ },
+ "delete_fix": {
+  "set": "wrong letter then delete",
+  "words": 15,
+  "word_accuracy": 1,
+  "mean_cer": 0,
+  "words_with_moving_letters": 7,
+  "word_accuracy_with_moving_letters": 1
+ },
+ "split": "val",
+ "engine_overrides": {}
+}

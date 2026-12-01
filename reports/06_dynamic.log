@@ -1,0 +1,40 @@
+D:\Projects\DS\SignSense\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+videos usable: 393 {'train': 274, 'test': 61, 'val': 58}
+movement speed in palm sizes per second (median per video):
+         median_speed  p90_speed  duration_s
+label                                       
+2-Hay            3.98      13.31        2.07
+Alifmad          1.84       7.78        1.47
+Aray             0.66       3.47        1.87
+Jeem             1.30       6.49        1.77
+train sequences 4918 {'none': 3000, 'Alifmad': 497, 'Aray': 490, 'Jeem': 490, '2-Hay': 441}
+val sequences 358 {'none': 300, 'Alifmad': 16, 'Aray': 15, 'Jeem': 14, '2-Hay': 13}
+test sequences 361 {'none': 300, 'Alifmad': 18, 'Aray': 17, 'Jeem': 15, '2-Hay': 11}
+{'model': 'LogisticRegression', 'val_accuracy': 0.9944, 'val_macro_f1': 0.9774, 'val_real_videos_acc': 0.9655, 'val_none_rejected': 1.0}
+{'model': 'RandomForest', 'val_accuracy': 0.9972, 'val_macro_f1': 0.9932, 'val_real_videos_acc': 1.0, 'val_none_rejected': 0.9967}
+{'model': 'HistGradientBoosting', 'val_accuracy': 1.0, 'val_macro_f1': 1.0, 'val_real_videos_acc': 1.0, 'val_none_rejected': 1.0}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796069275.280838   21272 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796069282.572688   21272 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+E0000 00:00:1796069286.337149   21272 util.cc:131] oneDNN supports DT_BOOL only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+{'model': 'GRU (48)', 'val_accuracy': 1.0, 'val_macro_f1': 1.0, 'val_real_videos_acc': 1.0, 'val_none_rejected': 1.0}
+chosen: GRU (48)
+{
+ "model": "GRU (48)",
+ "test_accuracy": 0.9917,
+ "test_macro_f1": 0.972,
+ "test_real_videos": 61,
+ "test_real_videos_acc": 0.9508,
+ "test_real_videos_wrongly_none": 2,
+ "test_none_rejected": 1.0,
+ "per_letter_recall": {
+  "Alifmad": 0.9444,
+  "Jeem": 0.9333,
+  "Aray": 0.9412,
+  "2-Hay": 1.0,
+  "none": 1.0
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "static_landmarks": {
+  "model": "MLP (256-128)",
+  "train_photos": "all",
+  "augmented": true,
+  "scored_on": "original photos of test people",
+  "test_photos": 454,
+  "test_people": 13,
+  "test_accuracy": 0.9581,
+  "test_macro_f1": 0.9578,
+  "test_top3": 0.9956,
+  "test_acc_95ci_people_bootstrap": [
+   0.938,
+   0.9744
+  ],
+  "test_acc_all_photos_incl_augmented": 0.9518,
+  "test_per_person_min": 0.8889,
+  "test_per_person_median": 0.9722,
+  "test_acc_counting_no_hand_as_wrong": 0.9498,
+  "coverage_table": [
+   {
+    "threshold": 0.5,
+    "kept": 1.0,
+    "acc_kept": 0.9581
+   },
+   {
+    "threshold": 0.7,
+    "kept": 0.991,
+    "acc_kept": 0.9622
+   },
+   {
+    "threshold": 0.8,
+    "kept": 0.982,
+    "acc_kept": 0.9686
+   },
+   {
+    "threshold": 0.9,
+    "kept": 0.969,
+    "acc_kept": 0.975
+   },
+   {
+    "threshold": 0.95,
+    "kept": 0.958,
+    "acc_kept": 0.9793
+   }
+  ],
+  "live_frame_acc": 0.8729,
+  "live_recordings_majority_correct": "35/40",
+  "live_coverage_table": [
+   {
+    "threshold": 0.5,
+    "kept": 1.0,
+    "acc_kept": 0.8729
+   },
+   {
+    "threshold": 0.7,
+    "kept": 0.998,
+    "acc_kept": 0.8747
+   },
+   {
+    "threshold": 0.8,
+    "kept": 0.992,
+    "acc_kept": 0.8782
+   },
+   {
+    "threshold": 0.9,
+    "kept": 0.977,
+    "acc_kept": 0.887
+   }
+  ]
+ },
+ "static_twins_merged_test_acc": 0.9824,
+ "static_images": {
+  "image_model": "mobilenetv2 frozen + logistic regression (C=0.1)",
+  "test_accuracy": 0.8546,
+  "test_macro_f1": 0.8514,
+  "test_top3": 0.9846,
+  "test_acc_95ci": [
+   0.8198,
+   0.8863
+  ],
+  "scored_on": "original photos of test people",
+  "fusion_weight_landmarks_chosen_on_val": 0.5,
+  "val_acc_by_weight": {
+   "0.0": 0.803,
+   "0.1": 0.8329,
+   "0.2": 0.8554,
+   "0.3": 0.8753,
+   "0.4": 0.9252,
+   "0.5": 0.9626,
+   "0.6": 0.9601,
+   "0.7": 0.9601,
+   "0.8": 0.9601,
+   "0.9": 0.9601,
+   "1.0": 0.9576
+  },
+  "test_acc_landmarks_only_same_images": 0.9581,
+  "test_acc_images_only_same_images": 0.8546,
+  "test_acc_fusion_chosen_same_images": 0.9692
+ },
+ "dynamic": {
+  "model": "GRU (48)",
+  "test_accuracy": 0.9917,
+  "test_macro_f1": 0.972,
+  "test_real_videos": 61,
+  "test_real_videos_acc": 0.9508,
+  "test_real_videos_wrongly_none": 2,
+  "test_none_rejected": 1.0,
+  "per_letter_recall": {
+   "Alifmad": 0.9444,
+   "Jeem": 0.9333,
+   "Aray": 0.9412,
+   "2-Hay": 1.0,
+   "none": 1.0
+  }
+ },
+ "space_delete": {
+  "threshold": 0.8,
+  "separation": {
+   "space": {
+    "median_distance_to_nearest_letter": 6.33,
+    "closest_letters": {
+     "Fay": 441,
+     "Say": 420,
+     "Sheen": 1
+    }
+   },
+   "delete": {
+    "median_distance_to_nearest_letter": 9.15,
+    "closest_letters": {
+     "Zaal": 401,
+     "Suad": 341,
+     "Alif": 9
+    }
+   },
+   "typical_letter_to_letter_nearest_distance": 0.37
+  },
+  "leave_one_recorder_out": [
+   {
+    "held_out_recorder": "aamina",
+    "space_recall": 1.0,
+    "delete_recall": 0.9817,
+    "false_alarms_on_test_letters": "0/454",
+    "letters_taken_for_control": {},
+    "letter_accuracy": 0.9559,
+    "false_alarms_on_live_webcam_letters": "0/480"
+   },
+   {
+    "held_out_recorder": "fahad",
+    "space_recall": 0.9963,
+    "delete_recall": 0.9606,
+    "false_alarms_on_test_letters": "0/454",
+    "letters_taken_for_control": {},
+    "letter_accuracy": 0.9626,
+    "false_alarms_on_live_webcam_letters": "0/480"
+   },
+   {
+    "held_out_recorder": "wisha",
+    "space_recall": 0.9967,
+    "delete_recall": 1.0,
+    "false_alarms_on_test_letters": "0/454",
+    "letters_taken_for_control": {},
+    "letter_accuracy": 0.9405,
+    "false_alarms_on_live_webcam_letters": "0/480"
+   }
+  ],
+  "letter_accuracy_without_controls": 0.9537
+ },
+ "backtest_test_people": {
+  "test_people_with_all_letters": 11,
+  "lexicon_words_correction_on": {
+   "set": "lexicon, correction on",
+   "words": 170,
+   "word_accuracy": 0.9824,
+   "mean_cer": 0.0061,
+   "words_with_moving_letters": 44,
+   "word_accuracy_with_moving_letters": 0.9545
+  },
+  "lexicon_words_correction_off": {
+   "set": "lexicon, correction off",
+   "words": 170,
+   "word_accuracy": 0.9765,
+   "mean_cer": 0.0108,
+   "words_with_moving_letters": 44,
+   "word_accuracy_with_moving_letters": 0.9318
+  },
+  "names_correction_on": {
+   "set": "names (not in dictionary)",
+   "words": 28,
+   "word_accuracy": 0.9286,
+   "mean_cer": 0.0179,
+   "words_with_moving_letters": 10,
+   "word_accuracy_with_moving_letters": 0.8
+  },
+  "delete_fix": {
+   "set": "wrong letter then delete",
+   "words": 15,
+   "word_accuracy": 1,
+   "mean_cer": 0,
+   "words_with_moving_letters": 7,
+   "word_accuracy_with_moving_letters": 1
+  },
+  "split": "test",
+  "engine_overrides": {}
+ },
+ "backtest_val_people": {
+  "test_people_with_all_letters": 8,
+  "lexicon_words_correction_on": {
+   "set": "lexicon, correction on",
+   "words": 170,
+   "word_accuracy": 0.9824,
+   "mean_cer": 0.0051,
+   "words_with_moving_letters": 44,
+   "word_accuracy_with_moving_letters": 0.9545
+  },
+  "lexicon_words_correction_off": {
+   "set": "lexicon, correction off",
+   "words": 170,
+   "word_accuracy": 0.9588,
+   "mean_cer": 0.0097,
+   "words_with_moving_letters": 44,
+   "word_accuracy_with_moving_letters": 0.8409
+  },
+  "names_correction_on": {
+   "set": "names (not in dictionary)",
+   "words": 28,
+   "word_accuracy": 1,
+   "mean_cer": 0,
+   "words_with_moving_letters": 10,
+   "word_accuracy_with_moving_letters": 1
+  },
+  "delete_fix": {
+   "set": "wrong letter then delete",
+   "words": 15,
+   "word_accuracy": 1,
+   "mean_cer": 0,
+   "words_with_moving_letters": 7,
+   "word_accuracy_with_moving_letters": 1
+  },
+  "split": "val",
+  "engine_overrides": {}
+ },
+ "browser_e2e": {
+  "summary": "12/12 words exact",
+  "method": "web app in Chrome (Claude browser pane), MediaPipe JS + exported models + engine; videos built from ORIGINAL photos and real videos of TEST people (pipeline/11_test_videos.py); every frame processed at 20 frames/s (seek mode)",
+  "ms_per_frame_incl_seek": "28-42",
+  "words": [
+   "جناح",
+   "اقبال",
+   "بلی",
+   "پشاور",
+   "احمد",
+   "فاطمہ",
+   "زینب",
+   "بلال",
+   "آمنہ",
+   "جمیل",
+   "وشا",
+   "فہد"
+  ],
+  "limits": "photos held still for 1.4 s and real videos; no space/delete in videos (no photos exist for them); not a live webcam"
+ },
+ "label_audit_least_consistent": {
+  "Tuey": 0.525,
+  "Daal": 0.531,
+  "Ghain": 0.789,
+  "Nuun": 0.821,
+  "Taay": 0.827,
+  "Meem": 0.846,
+  "Zuad": 0.873,
+  "Tay": 0.879
+ },
+ "static_model_selection_top5": [
+  {
+   "model": "MLP (256-128)",
+   "train_photos": "all",
+   "augmented": true,
+   "train_rows": 43443,
+   "fit_s": 57.6,
+   "val_accuracy": 0.9576,
+   "val_macro_f1": 0.9578,
+   "val_all_photos_acc": 0.9779,
+   "live_acc": 0.9,
+   "live_letters_majority": 36,
+   "ms_per_frame": 0.01
+  },
+  {
+   "model": "LogisticRegression",
+   "train_photos": "originals",
+   "augmented": true,
+   "train_rows": 14007,
+   "fit_s": 2.9,
+   "val_accuracy": 0.9576,
+   "val_macro_f1": 0.9576,
+   "val_all_photos_acc": 0.9614,
+   "live_acc": 0.8521,
+   "live_letters_majority": 34,
+   "ms_per_frame": 0.015
+  },
+  {
+   "model": "LogisticRegression",
+   "train_photos": "originals",
+   "augmented": false,
+   "train_rows": 2001,
+   "fit_s": 0.4,
+   "val_accuracy": 0.9576,
+   "val_macro_f1": 0.9573,
+   "val_all_photos_acc": 0.9611,
+   "live_acc": 0.8625,
+   "live_letters_majority": 35,
+   "ms_per_frame": 0.01
+  },
+  {
+   "model": "SVM (RBF)",
+   "train_photos": "all",
+   "augmented": false,
+   "train_rows": 14481,
+   "fit_s": 8.8,
+   "val_accuracy": 0.9576,
+   "val_macro_f1": 0.957,
+   "val_all_photos_acc": 0.9776,
+   "live_acc": 0.875,
+   "live_letters_majority": 35,
+   "ms_per_frame": 0.511
+  },
+  {
+   "model": "SVM (RBF)",
+   "train_photos": "all",
+   "augmented": true,
+   "train_rows": 43443,
+   "fit_s": 38.7,
+   "val_accuracy": 0.9576,
+   "val_macro_f1": 0.957,
+   "val_all_photos_acc": 0.9785,
+   "live_acc": 0.9,
+   "live_letters_majority": 36,
+   "ms_per_frame": 0.945
+  }
+ ]
+}
