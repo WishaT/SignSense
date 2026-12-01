@@ -69,7 +69,6 @@ SignSense/
 ├── tools/        Python-vs-browser parity checks and the word back-test
 ├── reports/      every result, log and figure; REVIEW.md is a short summary
 ├── docs/         full technical documentation (PDF and Word)
-└── legacy_v1/    the first version of the project, kept unchanged
 ```
 
 ## Documentation

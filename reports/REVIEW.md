@@ -1,6 +1,6 @@
 # SignSense v2: review of the rebuild (1 Dec 2026)
 
-Branch `v2-rebuild`. The old project is kept unchanged in `legacy_v1/`. Nothing is committed yet.
+Version 1 of the project is in the team's original repository, [Fahad1110136/SignSense](https://github.com/Fahad1110136/SignSense); this repository holds version 2 only.
 
 ## 1. Results (people the models never saw)
 

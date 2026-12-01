@@ -29,3 +29,4 @@ live_tests/
 !web/assets/models/hand_landmarker.task
 # local editor / preview settings
 .claude/
+
