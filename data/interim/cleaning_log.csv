@@ -1,0 +1,11 @@
+issue,files,action
+folders that are not one of the 40 classes,0,ignored
+"file in Original/Augmented folder that disagrees with its ""Generated"" name",0,kept; generated flag taken from the file name
+unreadable files,0,dropped
+file names not matching the naming pattern,4,kept; subject taken where possible
+class number in file name differs from folder,0,see below
+files whose exact copy sits in another class folder,0,drop the copy whose file-name class disagrees with its folder
+remaining name/folder mismatches (not duplicates),0,"kept, flagged for the landmark label audit"
+exact duplicate files (same bytes) within a class,920,"dropped, first copy kept"
+near-duplicate images (same perceptual hash and class),4557,"kept (augmented copies), grouped by subject in splits"
+images without a subject id,0,kept; grouped by file name

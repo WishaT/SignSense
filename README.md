@@ -39,9 +39,11 @@ In the app: **Pause** (or the P key) stops typing without turning off the camera
 
 ## Rebuild everything from the data
 
-The models and the website are already in the repository. To rebuild them:
+The models and the website are already in the repository. The cleaned data is too: `data/` holds the list of kept files, the hand points of every photo and video, the train/validation/test split and the team's gesture recordings (see [`data/README.md`](data/README.md)). So **retraining the models needs no download**: run steps 3, 4, 6, 7, 8, 9 and 12. Only steps 1, 2, 5, 10 and 11 read the photos and videos themselves.
 
-1. Download **UAlpha40 version 3** from [Mendeley Data](https://data.mendeley.com/datasets/3pvnnckxyb/3) (about 5.3 GB) and unzip it into `data/raw/extracted/`.
+To rebuild everything:
+
+1. Download **UAlpha40 version 3** from [Mendeley Data](https://data.mendeley.com/datasets/3pvnnckxyb/3) (about 5.3 GB) and unzip it into `data/raw/extracted/` (only for steps 1, 2, 5, 10 and 11).
 2. Install Python 3.12 and the pinned packages:
 
    ```powershell

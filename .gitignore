@@ -3,8 +3,15 @@ venv/
 .venv/
 env/
 
-# Dataset (too large for GitHub, download link is in the README)
-data/
+# Dataset: the raw photos and videos (5.6 GB) are too large for GitHub; download link in the README.
+# The small cleaned data (file list, hand points, splits) and the team's gesture recordings ARE committed.
+data/raw/
+data/processed/crops/
+data/processed/cnn_features_*.npz
+data/processed/*_probs.npz
+data/processed/letter_guide_sources.json
+data/interim/inventory.csv
+data/interim/only_in_*.csv
 *.zip
 *.mp4
 sample_data/
